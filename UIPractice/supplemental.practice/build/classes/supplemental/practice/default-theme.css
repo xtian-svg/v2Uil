@@ -1,0 +1,165 @@
+#main-background {
+    -fx-background-color: #F5F5F5;
+}
+
+
+#card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px; 
+    -fx-border-radius: 10px;  
+}
+
+.green-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 150px;
+    -fx-background-color: transparent;
+    -fx-border-color: #37823B;
+    -fx-background-radius: 5px;   
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+}
+
+.green-button:hover {
+    -fx-border-color: #37823B;
+    -fx-text-fill: #37823B;
+}
+
+.green-button:pressed {
+    -fx-background-color: #37823B; 
+    -fx-text-fill: white; 
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 5, 5);
+}
+
+.blue-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 140px;
+    -fx-background-color: transparent;
+    -fx-border-color: #134D9E;
+    -fx-background-radius: 5px;   
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+}
+
+.blue-button:hover {
+    -fx-border-color: #134D9E;
+    -fx-text-fill: #134D9E;
+}
+
+.blue-button:pressed {
+    -fx-background-color: #134D9E; 
+    -fx-text-fill: white; 
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 5, 5);
+}
+
+.red-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 140px;
+    -fx-background-color: transparent;
+    -fx-border-color:  #A80000;
+    -fx-background-radius: 5px;   
+    -fx-border-radius: 5px;
+    -fx-border-width: 1px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+}
+
+.red-button:hover {
+    -fx-border-color:  #A80000;
+    -fx-text-fill: #A80000;
+}
+
+.red-button:pressed {
+    -fx-background-color: #A80000; 
+    -fx-text-fill: white; 
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 10, 0, 5, 5);
+}
+
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: white;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+}
+
+.table-view .column-header:first-visible,
+.table-view .column-header:first-child {
+    -fx-background-radius: 10 0 0 0;
+    -fx-border-radius: 10 0 0 0;
+}
+
+.table-view .column-header:last-visible {
+    /*-fx-background-color: white;*/
+    -fx-background-radius: 0 10 0 0;
+    -fx-border-radius: 0 10 0 0;
+}
+
+
+
+/*.table-view .column-header-background { -fx-background-color: red; }*/
+/*.table-view .table-header-row         { -fx-background-color: green; }*/
+/*.table-view .column-header           { -fx-background-color: yellow; }*/
+/*.table-view .filler                  { -fx-background-color: blue; }*/
+/*.table-view .column-header .label    { -fx-background-color: orange; }*/
+
+/*.table-view .column-header-background {
+     set explicit background layers so radius is applied to each layer 
+    -fx-background-color: white, transparent;
+    -fx-background-insets: 0, 0;
+    -fx-background-radius: 10 10 0 0, 10 10 0 0;  round top-left & top-right only 
+    -fx-border-radius: 10 10 0 0;
+}*/
+
+.table-row-cell {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent lightgray transparent; /* bottom border only */
+    -fx-border-width: 0 0 1px 0; /* make it bold (2px) */
+}
+
+.table-row-cell:filled:hover {
+    -fx-background-color: #ced4da;
+    -fx-cursor: hand;
+}
+
+.table-row-cell:filled:selected {
+    -fx-background-color: #adb5bd;
+}
+
+.table-cell {
+    -fx-font-family: "Arial";
+    -fx-border-color: transparent transparent transparent lightgray;
+    -fx-border-insets: 6 0 6 0; 
+    -fx-padding: 8 8 0 8;
+    -fx-font-weight: bold;
+}
+
+
+.table-row-cell:filled:hover .table-cell {
+    -fx-text-fill: black; 
+    -fx-border-color: transparent transparent transparent #adb5bd;
+}
+
+.table-row-cell:filled:selected .table-cell{
+    -fx-text-fill: black; 
+    -fx-border-color: transparent transparent transparent #6c757d;
+}
+
+
+FontAwesomeIconView {
+    -fx-glyph-size: 20px;   
+}
+
+.padding-spacing {
+    -fx-padding: 5px;   
+    -fx-spacing: 8px;   
+}
+
+
+

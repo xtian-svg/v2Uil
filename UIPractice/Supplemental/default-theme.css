@@ -1,0 +1,50 @@
+#main-background {
+    -fx-background-color: #F5F5F5;
+}
+
+
+#card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px; 
+    -fx-border-radius: 10px;  
+}
+
+.green-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 150px;
+    -fx-background-color: transparent;
+    -fx-border-color: #4CAF50;
+    -fx-background-radius: 5px;   
+    -fx-border-radius: 5px;
+    -fx-border-width: 2px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+}
+
+.green-button:hover {
+    -fx-background-color: #4CAF50; /* fill background on hover */
+    -fx-text-fill: white;          /* change text color */
+}
+
+.green-button:pressed {
+    -fx-background-color: #4CAF50; /* fill background on hover */
+    -fx-text-fill: white;          /* change text color */
+}
+
+.blue-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 140px;
+}
+
+.red-button {
+    -fx-pref-height: 30px;
+    -fx-pref-width: 140px;
+}
+
+.padding-spacing {
+    -fx-padding: 5px;   
+    -fx-spacing: 8px;   
+}
+
+
+

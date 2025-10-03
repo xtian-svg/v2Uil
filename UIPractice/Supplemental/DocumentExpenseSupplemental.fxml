@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIconView?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane prefHeight="507.0" prefWidth="900.0" stylesheets="@css/default-theme.css" xmlns="http://javafx.com/javafx/8.0.102" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ph.softartifact.sdv.client.preown.view.controller.DocumentExpenseSupplementalController">
+   <children>
+      <VBox prefHeight="200.0" prefWidth="100.0" styleClass="padding-spacing" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox id="card" prefWidth="200.0" styleClass="padding-spacing">
+               <children>
+                  <Button fx:id="btnNewTransaction" mnemonicParsing="false" styleClass="green-button" text="New Transaction">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic></Button>
+                  <Button fx:id="btnLoadTransaction" mnemonicParsing="false" styleClass="blue-button" text="Load Transaction">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic></Button>
+               </children>
+            </HBox>
+            <HBox prefHeight="100.0" prefWidth="200.0" spacing="5.0">
+               <children>
+                  <VBox id="card" prefHeight="200.0" prefWidth="100.0" HBox.hgrow="ALWAYS" />
+                  <VBox id="card" layoutX="10.0" layoutY="10.0" prefHeight="200.0" prefWidth="100.0" HBox.hgrow="ALWAYS" />
+               </children>
+            </HBox>
+            <VBox id="card" prefWidth="100.0" VBox.vgrow="ALWAYS">
+               <children>
+                  <VBox prefHeight="200.0" prefWidth="100.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <HBox id="card" prefWidth="200.0" styleClass="padding-spacing">
+                           <children>
+                              <Button fx:id="btnInsertScope" mnemonicParsing="false" styleClass="blue-button" text="Insert Scope">
+                                 <graphic>
+                                    <FontAwesomeIconView />
+                                 </graphic>
+                              </Button>
+                              <Button fx:id="btnRemoveScopeItem" mnemonicParsing="false" styleClass="blue-button" text="Remove Item">
+                                 <graphic>
+                                    <FontAwesomeIconView />
+                                 </graphic>
+                              </Button>
+                           </children>
+                        </HBox>
+                     </children></VBox>
+               </children>
+            </VBox>
+            <HBox id="card" layoutX="15.0" layoutY="15.0" styleClass="padding-spacing">
+               <children>
+                  <Button fx:id="btnSave" mnemonicParsing="false" styleClass="green-button" text="Save">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic></Button>
+                  <Button fx:id="btnProcess" mnemonicParsing="false" styleClass="blue-button" text="Process">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic></Button>
+                  <Button fx:id="btnRefresh" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" styleClass="green-button" text="Refresh">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic>
+                  </Button>
+                  <Button fx:id="btnCancel" layoutX="10.0" layoutY="10.0" mnemonicParsing="false" styleClass="red-button" text="Cancel">
+                     <graphic>
+                        <FontAwesomeIconView />
+                     </graphic>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
